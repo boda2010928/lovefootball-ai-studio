@@ -1,0 +1,6 @@
+{
+  "name": "Love Football",
+  "description": "منصة كرة قدم عربية احترافية تضم 15 دوريًا عالميًا وعربيًا، نتائج المباريات المباشرة، التشكيلات، الهدافين، القنوات الناقلة، الأخبار، الانتقالات، ونظام تعليقات تفاعلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
